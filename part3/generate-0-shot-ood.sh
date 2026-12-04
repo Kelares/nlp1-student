@@ -17,8 +17,10 @@ OUTPUT_OOD_PATH="part3/predictions/ood"
 
 echo "Activating environment"
 #Add the path to the virtual environment you have created
-source /home/eilia/nlp1-student/.venv/bin/activate
+source /home/scur0810/nlp1-student/.venv/bin/activate
 
+nvidia-smi
+python3 -c "import torch; print(torch.cuda.is_available())"
 echo "Executing python script"
 #Generating the out-of-distribution predictions
 python3 part3/utils/generate.py \

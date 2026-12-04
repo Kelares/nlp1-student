@@ -74,6 +74,7 @@ class Generation:
 
     def _batch_inputs(self, questions: list, instruction: str):
         input_ids_list = [self._prompt_ids(q, instruction) for q in questions]
+        input_ids_list = [x["input_ids"] if hasattr(x, "keys") else x for x in input_ids_list]
         padded = self.tokenizer.pad(
             {"input_ids": input_ids_list},
             padding=True,

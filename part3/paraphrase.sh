@@ -17,7 +17,7 @@ NUM_SAMPLES_PER_CLASS=100
 
 echo "Activating environment"
 #Add the path to the virtual environment you have created
-source /home/eilia/nlp1-student/.venv/bin/activate
+source /home/scur0810/nlp1-student/.venv/bin/activate
 
 export HF_HOME=/projects/0/gusr0466/eilia/hf_cache
 export NLTK_DATA=/projects/0/gusr0466/eilia/nltk_data

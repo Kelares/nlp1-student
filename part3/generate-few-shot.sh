@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH --time=00:30:00
+#SBATCH --time=01:30:00
 #SBATCH --partition=gpu_a100
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
@@ -17,7 +17,7 @@ OUTPUT_ID_PATH="part3/predictions"
 
 echo "Activating environment"
 #Add the path to the virtual environment you have created
-source /home/eilia/nlp1-student/.venv/bin/activate
+source /home/scur0810/nlp1-student/.venv/bin/activate
 
 echo "Executing python script"
 # In order to generate the in-distribution predictions

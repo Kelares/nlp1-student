@@ -18,7 +18,7 @@ ADAPTER_PATH="/projects/0/gusr0466/eilia/lora-models"
 
 echo "Activating environment"
 #Add the path to the virtual environment you have created
-source /home/eilia/nlp1-student/.venv/bin/activate
+source /home/scur0810/nlp1-student/.venv/bin/activate
 
 echo "Executing python script"
 
