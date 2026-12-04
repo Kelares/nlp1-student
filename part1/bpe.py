@@ -156,5 +156,6 @@ def segment_text(text, model):
     Returns one list of BPE units per original word.
     """
     entries = pretokenize(text)
+    print(entries)
     return list(itertools.chain.from_iterable(segment_entry(entry, model) for entry in entries))
 
